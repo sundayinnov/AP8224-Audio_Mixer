@@ -1,0 +1,417 @@
+19:48:12 **** Incremental Build of configuration Debug for project roboeffect_release ****
+make all 
+/usr/bin/make --no-print-directory pre-build
+../tools/adapt_files_gen.exe -i ../middleware/roboeffect/graphics/ -o ../main/ && ../tools/v3_params_func_gen.exe -e ../tools/params_msg_mapping.xlsx -p ../ -b ../middleware/roboeffect/roboeffect_lib/roboeffect_library_info.bin -o ../main/ -w
+adapt files generater, ver=1.1
+recur: C:\Users\Administrator\Desktop\240729\software\roboeffect_release_robov_2.22.0\roboeffect_release\middleware\roboeffect\graphics\user_effect_flow_demo.c, demo
+Match source: DEMO_SOURCE_I2S0_RX             
+Match source: DEMO_SOURCE_AP82_MIC            
+Match sink: DEMO_SINK_I2S0_TX             
+Match sink: DEMO_SINK_AP82_DAC0           
+Effect Control Code Generator, ver=v2.8, table_ver=0.2.0
+BIN file: ../middleware/roboeffect/roboeffect_lib/roboeffect_library_info.bin.
+Output: ../main/.
+make[1]: [makefile:133: pre-build] Error 1 (ignored)
+ 
+/usr/bin/make --no-print-directory main-build
+Building file: ../main/communication.c
+Invoking: Andes C Compiler
+nds32le-elf-gcc -mext-dsp -mext-zol -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/fatfs/inc" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/third_party_effect/simple_gain" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/third_party_effect" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/graphics" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/roboeffect_lib" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/driver/driver/inc" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/roboeffect_lib/wraps" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/driver/driver_api/inc" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/driver/driver_api/inc/otg" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/main" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/user" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/audio/inc" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/mv_utils/inc" -O3 -mcmodel=medium -g3 -Wall -mcpu=d1088-spu -ffunction-sections -fdata-sections -c -fmessage-length=0 -mext-dsp -mext-zol -ldsp -std=gnu99 -MMD -MP -MF"main/communication.d" -MT"main/communication.d main/communication.o" -o "main/communication.o" "../main/communication.c"
+../main/communication.c: In function 'Comm_Form_Rsp_VER_0x00':
+../main/communication.c:313:5: warning: pointer targets in assignment differ in signedness [-Wpointer-sign]
+  pp = &buffer[15];
+     ^
+../main/communication.c:280:13: warning: unused variable 'qq' [-Wunused-variable]
+  char *pp, *qq;
+             ^
+../main/communication.c: In function 'Communication_Effect_0x01':
+../main/communication.c:404:11: warning: unused variable 'pp' [-Wunused-variable]
+  int16_t *pp, i;
+           ^
+../main/communication.c: In function 'roboeffect_effect_update_params_entrance':
+../main/communication.c:486:24: warning: variable 'ret' set but not used [-Wunused-but-set-variable]
+  ROBOEFFECT_ERROR_CODE ret;
+                        ^
+../main/communication.c:485:6: warning: unused variable 'i' [-Wunused-variable]
+  int i;
+      ^
+../main/communication.c: In function 'Comm_PGA0_0x03':
+../main/communication.c:1407:11: warning: unused variable 'TmpData' [-Wunused-variable]
+  uint32_t TmpData;
+           ^
+../main/communication.c: In function 'Communication_Effect_0x03':
+../main/communication.c:1624:12: warning: unused variable 'pp' [-Wunused-variable]
+   int16_t *pp;
+            ^
+../main/communication.c:1620:13: warning: unused variable 'k' [-Wunused-variable]
+  uint16_t i,k;
+             ^
+../main/communication.c:1619:11: warning: unused variable 'TmpData' [-Wunused-variable]
+  uint32_t TmpData;
+           ^
+../main/communication.c: In function 'Comm_ADC0_0x04':
+../main/communication.c:1655:11: warning: unused variable 'TmpData' [-Wunused-variable]
+  uint32_t TmpData;
+           ^
+../main/communication.c: In function 'Communication_Effect_0x04':
+../main/communication.c:1770:13: warning: unused variable 'k' [-Wunused-variable]
+  uint16_t i,k;
+             ^
+../main/communication.c: In function 'Comm_AGC0_0x05':
+../main/communication.c:1806:11: warning: unused variable 'TmpData' [-Wunused-variable]
+  uint32_t TmpData;
+           ^
+../main/communication.c: In function 'Communication_Effect_0x05':
+../main/communication.c:1930:13: warning: unused variable 'k' [-Wunused-variable]
+  uint16_t i,k;
+             ^
+../main/communication.c: In function 'Comm_PGA1_0x06':
+../main/communication.c:1966:11: warning: unused variable 'TmpData' [-Wunused-variable]
+  uint32_t TmpData;
+           ^
+../main/communication.c: In function 'Communication_Effect_0x06':
+../main/communication.c:2186:12: warning: unused variable 'pp' [-Wunused-variable]
+   int16_t *pp;
+            ^
+../main/communication.c:2182:13: warning: unused variable 'k' [-Wunused-variable]
+  uint16_t i,k;
+             ^
+../main/communication.c:2181:11: warning: unused variable 'TmpData' [-Wunused-variable]
+  uint32_t TmpData;
+           ^
+../main/communication.c: In function 'Comm_ADC1_0x07':
+../main/communication.c:2222:11: warning: unused variable 'TmpData' [-Wunused-variable]
+  uint32_t TmpData;
+           ^
+../main/communication.c: In function 'Communication_Effect_0x07':
+../main/communication.c:2336:13: warning: unused variable 'k' [-Wunused-variable]
+  uint16_t i,k;
+             ^
+../main/communication.c: In function 'Comm_AGC1_0x08':
+../main/communication.c:2368:11: warning: unused variable 'TmpData' [-Wunused-variable]
+  uint32_t TmpData;
+           ^
+../main/communication.c: In function 'Communication_Effect_0x08':
+../main/communication.c:2493:13: warning: unused variable 'k' [-Wunused-variable]
+  uint16_t i,k;
+             ^
+../main/communication.c: In function 'Comm_DAC0_0x09':
+../main/communication.c:2531:14: warning: unused variable 'TmpData' [-Wunused-variable]
+     uint32_t TmpData;
+              ^
+../main/communication.c: In function 'Communication_Effect_0x09':
+../main/communication.c:2687:13: warning: unused variable 'k' [-Wunused-variable]
+  uint16_t i,k;
+             ^
+../main/communication.c: In function 'Comm_DAC1_0x0A':
+../main/communication.c:2720:14: warning: unused variable 'TmpData' [-Wunused-variable]
+     uint32_t TmpData;
+              ^
+../main/communication.c: In function 'Communication_Effect_0x0A':
+../main/communication.c:2870:13: warning: unused variable 'k' [-Wunused-variable]
+  uint16_t i,k;
+             ^
+../main/communication.c: In function 'Comm_I2S0_0x0B':
+../main/communication.c:2904:14: warning: unused variable 'TmpData' [-Wunused-variable]
+     uint32_t TmpData;
+              ^
+../main/communication.c: In function 'Communication_Effect_0x0B':
+../main/communication.c:3031:13: warning: unused variable 'k' [-Wunused-variable]
+  uint16_t i,k;
+             ^
+../main/communication.c: In function 'Comm_I2S1_0x0C':
+../main/communication.c:3066:11: warning: unused variable 'TmpData' [-Wunused-variable]
+  uint32_t TmpData;
+           ^
+../main/communication.c: In function 'Communication_Effect_0x0C':
+../main/communication.c:3201:13: warning: unused variable 'k' [-Wunused-variable]
+  uint16_t i,k;
+             ^
+../main/communication.c: In function 'Comm_SPDIF_0x0D':
+../main/communication.c:3236:11: warning: unused variable 'TmpData' [-Wunused-variable]
+  uint32_t TmpData;
+           ^
+../main/communication.c: In function 'Communication_Effect_0x0D':
+../main/communication.c:3290:13: warning: unused variable 'k' [-Wunused-variable]
+  uint16_t i,k;
+             ^
+../main/communication.c:3290:11: warning: unused variable 'i' [-Wunused-variable]
+  uint16_t i,k;
+           ^
+../main/communication.c: In function 'Communication_Effect_0x0E':
+../main/communication.c:3368:13: warning: unused variable 'k' [-Wunused-variable]
+  uint16_t i,k;
+             ^
+../main/communication.c:3368:11: warning: unused variable 'i' [-Wunused-variable]
+  uint16_t i,k;
+           ^
+../main/communication.c: In function 'Communication_Effect_0xfe':
+../main/communication.c:3469:15: warning: unused variable 'i' [-Wunused-variable]
+  int32_t ret, i;
+               ^
+../main/communication.c:3469:10: warning: unused variable 'ret' [-Wunused-variable]
+  int32_t ret, i;
+          ^
+../main/communication.c: In function 'Communication_Effect_0xff':
+../main/communication.c:3489:15: warning: unused variable 'i' [-Wunused-variable]
+  int32_t ret, i;
+               ^
+../main/communication.c:3489:10: warning: unused variable 'ret' [-Wunused-variable]
+  int32_t ret, i;
+          ^
+../main/communication.c: In function 'Comm_Form_Rsp_USERDATA_0xFC':
+../main/communication.c:3539:11: warning: unused variable 'ChipID' [-Wunused-variable]
+  uint64_t ChipID;
+           ^
+../main/communication.c:3538:7: warning: unused variable 'chip_id_str' [-Wunused-variable]
+  char chip_id_str[16] = {0};
+       ^
+../main/communication.c: In function 'Communication_Effect_0xFB':
+../main/communication.c:3619:61: warning: pointer targets in passing argument 3 of 'roboeffect_get_effect_size' differ in signedness [-Wpointer-sign]
+   ret = roboeffect_get_effect_size(context_memory, addr[i], &t_size);
+                                                             ^
+In file included from ../main/communication.c:32:0:
+/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/roboeffect_lib/roboeffect_api.h:434:23: note: expected 'uint32_t *' but argument is of type 'int32_t *'
+ ROBOEFFECT_ERROR_CODE roboeffect_get_effect_size(void *context, uint8_t address, uint32_t *context_size);
+                       ^
+../main/communication.c:3605:10: warning: unused variable 'rsp_byte' [-Wunused-variable]
+  uint8_t rsp_byte = 0xfc;
+          ^
+Finished building: ../main/communication.c
+ 
+Building file: ../main/flashbin_utils.c
+Invoking: Andes C Compiler
+nds32le-elf-gcc -mext-dsp -mext-zol -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/fatfs/inc" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/third_party_effect/simple_gain" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/third_party_effect" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/graphics" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/roboeffect_lib" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/driver/driver/inc" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/roboeffect_lib/wraps" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/driver/driver_api/inc" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/driver/driver_api/inc/otg" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/main" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/user" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/audio/inc" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/mv_utils/inc" -O3 -mcmodel=medium -g3 -Wall -mcpu=d1088-spu -ffunction-sections -fdata-sections -c -fmessage-length=0 -mext-dsp -mext-zol -ldsp -std=gnu99 -MMD -MP -MF"main/flashbin_utils.d" -MT"main/flashbin_utils.d main/flashbin_utils.o" -o "main/flashbin_utils.o" "../main/flashbin_utils.c"
+../main/flashbin_utils.c: In function 'roboeffect_effect_enquiry_stream':
+../main/flashbin_utils.c:95:10: warning: pointer targets in passing argument 1 of 'strcpy' differ in signedness [-Wpointer-sign]
+   strcpy(&temp[14], graph_name);
+          ^
+In file included from /cygdrive/d/Andestech/AndeSight_RDS_v323/toolchains/nds32le-elf-mculib-v3s/nds32le-elf/sys-include/stdlib.h:11:0,
+                 from ../main/flashbin_utils.c:13:
+/cygdrive/d/Andestech/AndeSight_RDS_v323/toolchains/nds32le-elf-mculib-v3s/nds32le-elf/sys-include/string.h:30:8: note: expected 'char * restrict' but argument is of type 'uint8_t *'
+ char  *_EXFUN(strcpy,(char *__restrict, const char *__restrict));
+        ^
+In file included from ../main/flashbin_utils.c:20:0:
+/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/user/user_config.h:115:31: warning: passing argument 1 of 'roboeffect_flashbin_check_whole_bin' makes pointer from integer without a cast
+ #define ROBO_FLASHBIN_ADDRESS (0xCE000)
+                               ^
+../main/flashbin_utils.c:139:42: note: in expansion of macro 'ROBO_FLASHBIN_ADDRESS'
+   if(roboeffect_flashbin_check_whole_bin(ROBO_FLASHBIN_ADDRESS, NULL))
+                                          ^
+../main/flashbin_utils.c:42:6: note: expected 'uint8_t *' but argument is of type 'int'
+ bool roboeffect_flashbin_check_whole_bin(uint8_t *flashbin_data, uint32_t *data_size);
+      ^
+In file included from ../main/flashbin_utils.c:20:0:
+/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/user/user_config.h:115:31: warning: passing argument 1 of 'roboeffect_flashbin_get_flow_by_index' makes pointer from integer without a cast
+ #define ROBO_FLASHBIN_ADDRESS (0xCE000)
+                               ^
+../main/flashbin_utils.c:142:57: note: in expansion of macro 'ROBO_FLASHBIN_ADDRESS'
+    if((data_ptr = roboeffect_flashbin_get_flow_by_index(ROBO_FLASHBIN_ADDRESS, g_flow_index, NULL)) != NULL)
+                                                         ^
+../main/flashbin_utils.c:43:10: note: expected 'uint8_t *' but argument is of type 'int'
+ uint8_t *roboeffect_flashbin_get_flow_by_index(uint8_t *flashbin_data, uint32_t flow_index, uint32_t *data_size);
+          ^
+In file included from ../main/flashbin_utils.c:20:0:
+/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/user/user_config.h:115:31: warning: passing argument 1 of 'roboeffect_flashbin_check_whole_bin' makes pointer from integer without a cast
+ #define ROBO_FLASHBIN_ADDRESS (0xCE000)
+                               ^
+../main/flashbin_utils.c:194:45: note: in expansion of macro 'ROBO_FLASHBIN_ADDRESS'
+      if(roboeffect_flashbin_check_whole_bin(ROBO_FLASHBIN_ADDRESS, &tSize))
+                                             ^
+../main/flashbin_utils.c:42:6: note: expected 'uint8_t *' but argument is of type 'int'
+ bool roboeffect_flashbin_check_whole_bin(uint8_t *flashbin_data, uint32_t *data_size);
+      ^
+../main/flashbin_utils.c:196:29: warning: assignment makes pointer from integer without a cast
+       g_status_machine.data = ROBO_FLASHBIN_ADDRESS;
+                             ^
+In file included from ../main/flashbin_utils.c:20:0:
+/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/user/user_config.h:115:31: warning: passing argument 1 of 'roboeffect_flashbin_get_bin_header' makes pointer from integer without a cast
+ #define ROBO_FLASHBIN_ADDRESS (0xCE000)
+                               ^
+../main/flashbin_utils.c:202:44: note: in expansion of macro 'ROBO_FLASHBIN_ADDRESS'
+      if(roboeffect_flashbin_get_bin_header(ROBO_FLASHBIN_ADDRESS, &tSize))
+                                            ^
+../main/flashbin_utils.c:41:6: note: expected 'uint8_t *' but argument is of type 'int'
+ bool roboeffect_flashbin_get_bin_header(uint8_t *flashbin_data, uint32_t *data_size);
+      ^
+../main/flashbin_utils.c:204:29: warning: assignment makes pointer from integer without a cast
+       g_status_machine.data = ROBO_FLASHBIN_ADDRESS;
+                             ^
+In file included from ../main/flashbin_utils.c:20:0:
+/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/user/user_config.h:115:31: warning: passing argument 1 of 'roboeffect_flashbin_check_whole_bin' makes pointer from integer without a cast
+ #define ROBO_FLASHBIN_ADDRESS (0xCE000)
+                               ^
+../main/flashbin_utils.c:210:45: note: in expansion of macro 'ROBO_FLASHBIN_ADDRESS'
+      if(roboeffect_flashbin_check_whole_bin(ROBO_FLASHBIN_ADDRESS, &tSize))
+                                             ^
+../main/flashbin_utils.c:42:6: note: expected 'uint8_t *' but argument is of type 'int'
+ bool roboeffect_flashbin_check_whole_bin(uint8_t *flashbin_data, uint32_t *data_size);
+      ^
+In file included from ../main/flashbin_utils.c:20:0:
+/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/user/user_config.h:115:31: warning: passing argument 1 of 'roboeffect_flashbin_get_flow_by_index' makes pointer from integer without a cast
+ #define ROBO_FLASHBIN_ADDRESS (0xCE000)
+                               ^
+../main/flashbin_utils.c:213:60: note: in expansion of macro 'ROBO_FLASHBIN_ADDRESS'
+       if((data_ptr = roboeffect_flashbin_get_flow_by_index(ROBO_FLASHBIN_ADDRESS, buf[2], &tSize)) != NULL)
+                                                            ^
+../main/flashbin_utils.c:43:10: note: expected 'uint8_t *' but argument is of type 'int'
+ uint8_t *roboeffect_flashbin_get_flow_by_index(uint8_t *flashbin_data, uint32_t flow_index, uint32_t *data_size);
+          ^
+In file included from ../main/flashbin_utils.c:20:0:
+/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/user/user_config.h:115:31: warning: passing argument 1 of 'roboeffect_flashbin_get_sub_type' makes pointer from integer without a cast
+ #define ROBO_FLASHBIN_ADDRESS (0xCE000)
+                               ^
+../main/flashbin_utils.c:223:54: note: in expansion of macro 'ROBO_FLASHBIN_ADDRESS'
+      if((data_ptr = roboeffect_flashbin_get_sub_type(ROBO_FLASHBIN_ADDRESS, buf[2], *((uint32_t*)&buf[3]), FALSE, &tSize)) != NULL)
+                                                      ^
+../main/flashbin_utils.c:45:10: note: expected 'uint8_t *' but argument is of type 'int'
+ uint8_t *roboeffect_flashbin_get_sub_type(uint8_t *flashbin_data, uint32_t flow_index, uint32_t sub_type, bool is_raw, uint32_t *data_size);
+          ^
+In file included from ../main/flashbin_utils.c:20:0:
+/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/user/user_config.h:115:31: warning: passing argument 1 of 'roboeffect_flashbin_get_sub_type' makes pointer from integer without a cast
+ #define ROBO_FLASHBIN_ADDRESS (0xCE000)
+                               ^
+../main/flashbin_utils.c:234:53: note: in expansion of macro 'ROBO_FLASHBIN_ADDRESS'
+     if((data_ptr = roboeffect_flashbin_get_sub_type(ROBO_FLASHBIN_ADDRESS, g_flow_index, 0x07, FALSE, &tSize)) != NULL)
+                                                     ^
+../main/flashbin_utils.c:45:10: note: expected 'uint8_t *' but argument is of type 'int'
+ uint8_t *roboeffect_flashbin_get_sub_type(uint8_t *flashbin_data, uint32_t flow_index, uint32_t sub_type, bool is_raw, uint32_t *data_size);
+          ^
+../main/flashbin_utils.c:237:33: warning: assignment makes integer from pointer without a cast
+      g_status_machine.total_len = data_ptr + 4 + 4 + *((uint32_t*)(data_ptr + 4));
+                                 ^
+Finished building: ../main/flashbin_utils.c
+ 
+Building file: ../main/main.c
+Invoking: Andes C Compiler
+nds32le-elf-gcc -mext-dsp -mext-zol -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/fatfs/inc" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/third_party_effect/simple_gain" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/third_party_effect" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/graphics" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/roboeffect_lib" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/driver/driver/inc" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/roboeffect_lib/wraps" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/driver/driver_api/inc" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/driver/driver_api/inc/otg" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/main" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/user" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/audio/inc" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/mv_utils/inc" -O3 -mcmodel=medium -g3 -Wall -mcpu=d1088-spu -ffunction-sections -fdata-sections -c -fmessage-length=0 -mext-dsp -mext-zol -ldsp -std=gnu99 -MMD -MP -MF"main/main.d" -MT"main/main.d main/main.o" -o "main/main.o" "../main/main.c"
+../main/main.c: In function 'demo_patameter_configure':
+../main/main.c:241:17: warning: unused variable 'param0' [-Wunused-variable]
+  static int16_t param0 = 0;
+                 ^
+../main/main.c:240:14: warning: unused variable 'enable' [-Wunused-variable]
+  static bool enable = TRUE;
+              ^
+../main/main.c: In function 'hardware_pipe_reset':
+../main/main.c:477:2: warning: implicit declaration of function 'RST_I2SModule' [-Wimplicit-function-declaration]
+  RST_I2SModule(I2S0_MODULE);
+  ^
+../main/main.c: In function 'play_audio_data':
+../main/main.c:760:11: warning: unused variable 'size' [-Wunused-variable]
+  uint32_t size;
+           ^
+../main/main.c: In function 'micvol_up':
+../main/main.c:967:16: warning: assignment discards 'const' qualifier from pointer target type
+     if((params = roboeffect_get_effect_parameter(context_memory, 0x8c, 0x01)) != NULL)
+                ^
+../main/main.c: In function 'micvol_down':
+../main/main.c:991:16: warning: assignment discards 'const' qualifier from pointer target type
+     if((params = roboeffect_get_effect_parameter(context_memory, 0x8c, 0x01)) != NULL)
+                ^
+../main/main.c: In function 'echo_up':
+../main/main.c:1015:16: warning: assignment discards 'const' qualifier from pointer target type
+     if((params = roboeffect_get_effect_parameter(context_memory, 0x8B, 0x06)) != NULL)
+                ^
+../main/main.c:1026:16: warning: assignment discards 'const' qualifier from pointer target type
+     if((params = roboeffect_get_effect_parameter(context_memory, 0x8B, 0x05)) != NULL)
+                ^
+../main/main.c: In function 'echo_down':
+../main/main.c:1041:16: warning: assignment discards 'const' qualifier from pointer target type
+     if((params = roboeffect_get_effect_parameter(context_memory, 0x8B, 0x06)) != NULL)
+                ^
+../main/main.c:1052:16: warning: assignment discards 'const' qualifier from pointer target type
+     if((params = roboeffect_get_effect_parameter(context_memory, 0x8B, 0x05)) != NULL)
+                ^
+../main/main.c: In function 'reverb_up':
+../main/main.c:1067:16: warning: assignment discards 'const' qualifier from pointer target type
+     if((params = roboeffect_get_effect_parameter(context_memory, 0x93, 0x06)) != NULL)
+                ^
+../main/main.c: In function 'reverb_down':
+../main/main.c:1082:16: warning: assignment discards 'const' qualifier from pointer target type
+     if((params = roboeffect_get_effect_parameter(context_memory, 0x93, 0x06)) != NULL)
+                ^
+../main/main.c: In function 'main':
+../main/main.c:1205:2: warning: implicit declaration of function 'ChipInitTrigTypeSet' [-Wimplicit-function-declaration]
+  ChipInitTrigTypeSet(0x60);
+  ^
+../main/main.c:1483:4: warning: format '%d' expects argument of type 'int', but argument 2 has type 'int32_t' [-Wformat=]
+    DBG("current memory: %d\n", roboeffect_size);
+    ^
+../main/main.c:1483:4: warning: format '%d' expects argument of type 'int', but argument 2 has type 'int32_t' [-Wformat=]
+../main/main.c:1502:3: warning: format '%d' expects argument of type 'int', but argument 2 has type 'int32_t' [-Wformat=]
+   DBG("Heap free space: %d\n", roboeffect_size_max);
+   ^
+../main/main.c:1502:3: warning: format '%d' expects argument of type 'int', but argument 2 has type 'int32_t' [-Wformat=]
+../main/main.c:1526:3: warning: format '%d' expects argument of type 'int', but argument 2 has type 'uint32_t' [-Wformat=]
+   DBG("frame size = %d, free = %d, sr = %d\n", frame_size, roboeffect_get_free_memory_space(context_memory), g_user_effect_list->sample_rate);
+   ^
+../main/main.c:1526:3: warning: format '%d' expects argument of type 'int', but argument 3 has type 'uint32_t' [-Wformat=]
+../main/main.c:1526:3: warning: format '%d' expects argument of type 'int', but argument 4 has type 'uint32_t' [-Wformat=]
+../main/main.c:1526:3: warning: format '%d' expects argument of type 'int', but argument 2 has type 'uint32_t' [-Wformat=]
+../main/main.c:1526:3: warning: format '%d' expects argument of type 'int', but argument 3 has type 'uint32_t' [-Wformat=]
+../main/main.c:1526:3: warning: format '%d' expects argument of type 'int', but argument 4 has type 'uint32_t' [-Wformat=]
+../main/main.c:1610:22: warning: pointer targets in passing argument 1 of 'UART0_RecvByte' differ in signedness [-Wpointer-sign]
+    if(UART0_RecvByte(&c))//example for force to upgrade by PC_Tools with flashboot
+                      ^
+In file included from ../main/main.c:21:0:
+/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/driver/driver/inc/uarts.h:173:6: note: expected 'uint8_t *' but argument is of type 'char *'
+ bool UART0_RecvByte(uint8_t* Val);
+      ^
+../main/main.c:1468:32: warning: unused variable 'rst_cnt' [-Wunused-variable]
+   static uint32_t counter = 0, rst_cnt = 0, mute_count = 16;
+                                ^
+../main/main.c:1468:19: warning: unused variable 'counter' [-Wunused-variable]
+   static uint32_t counter = 0, rst_cnt = 0, mute_count = 16;
+                   ^
+../main/main.c:1179:11: warning: unused variable 'temp_data' [-Wunused-variable]
+  uint32_t temp_data = 0, frame_size;
+           ^
+../main/main.c:1178:10: warning: unused variable 'ret' [-Wunused-variable]
+  int32_t ret;
+          ^
+../main/main.c: At top level:
+../main/main.c:196:13: warning: 'led_init' defined but not used [-Wunused-function]
+ static void led_init(void)
+             ^
+../main/main.c:212:13: warning: 'led_play' defined but not used [-Wunused-function]
+ static void led_play(void)
+             ^
+../main/main.c:660:13: warning: 'agc_config' defined but not used [-Wunused-function]
+ static void agc_config(void)
+             ^
+../main/main.c:758:13: warning: 'play_audio_data' defined but not used [-Wunused-function]
+ static void play_audio_data(uint8_t *data, uint32_t length)
+             ^
+Finished building: ../main/main.c
+ 
+Building file: ../main/roboeffect_adapt.c
+Invoking: Andes C Compiler
+nds32le-elf-gcc -mext-dsp -mext-zol -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/fatfs/inc" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/third_party_effect/simple_gain" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/third_party_effect" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/graphics" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/roboeffect_lib" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/driver/driver/inc" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/roboeffect_lib/wraps" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/driver/driver_api/inc" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/driver/driver_api/inc/otg" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/main" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/user" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/audio/inc" -I"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/mv_utils/inc" -O3 -mcmodel=medium -g3 -Wall -mcpu=d1088-spu -ffunction-sections -fdata-sections -c -fmessage-length=0 -mext-dsp -mext-zol -ldsp -std=gnu99 -MMD -MP -MF"main/roboeffect_adapt.d" -MT"main/roboeffect_adapt.d main/roboeffect_adapt.o" -o "main/roboeffect_adapt.o" "../main/roboeffect_adapt.c"
+Finished building: ../main/roboeffect_adapt.c
+ 
+Building target: roboeffect_release.adx
+Invoking: Andes C Linker
+nds32le-elf-gcc -O3 -nostartfiles -static -L"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/audio" -L"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/middleware/roboeffect/roboeffect_lib" -L"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/driver/driver" -mcmodel=medium -T"/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/roboeffect_release/nds32-ae210p.ld" -Wl,--gc-sections -mvh -mext-dsp -mext-zol -ldsp -o "roboeffect_release.adx"  ./driver/driver_api/src/adc_interface.o ./driver/driver_api/src/dac_interface.o ./driver/driver_api/src/fft_api.o ./driver/driver_api/src/i2c_host.o ./driver/driver_api/src/i2c_interface.o ./driver/driver_api/src/i2s_interface.o ./driver/driver_api/src/sadc_interface.o ./driver/driver_api/src/sd_card.o ./driver/driver_api/src/sw_uart.o ./driver/driver_api/src/uarts_interface.o  ./driver/driver_api/src/otg/device/otg_device_standard_request.o ./driver/driver_api/src/otg/device/otg_device_stor.o  ./main/adc_key.o ./main/audio_data.o ./main/auto_gen_msg_process.o ./main/communication.o ./main/flash_boot.o ./main/flashbin_utils.o ./main/heap.o ./main/main.o ./main/otg_device_audio.o ./main/roboeffect_adapt.o ./main/roboeffect_prot.o ./main/wav_io.o  ./middleware/audio/src/audio_decoder_api.o ./middleware/audio/src/mvstdio.o  ./middleware/fatfs/src/diskio.o ./middleware/fatfs/src/ff.o ./middleware/fatfs/src/ffpresearch.o ./middleware/fatfs/src/ffsystem.o ./middleware/fatfs/src/ffunicode.o  ./middleware/mv_utils/src/mcu_circular_buf.o  ./middleware/roboeffect/graphics/user_effect_flow_demo.o  ./middleware/roboeffect/roboeffect_lib/roboeffect_api.o  ./middleware/roboeffect/roboeffect_lib/wraps/motor_api.o ./middleware/roboeffect/roboeffect_lib/wraps/motor_data.o ./middleware/roboeffect/roboeffect_lib/wraps/motor_wrap.o  ./middleware/roboeffect/third_party_effect/simple_gain/simple_gain.o  ./startup/crt0.o ./startup/init-default.o ./startup/interrupt.o ./startup/retarget.o   -lDriver -lRoboeffect -lbeamforming -lAudioEffectLibrary -lAudioDecoderLibrary -lVocalCut -ldsp -lm
+Finished building target: roboeffect_release.adx
+ 
+Invoking: NM (symbol listing)
+nds32le-elf-nm -n -l -C "roboeffect_release.adx" > output/symbol.txt
+Finished building: output/symbol.txt
+ 
+Invoking: Readelf (ELF info listing)
+nds32le-elf-readelf -a "roboeffect_release.adx" > output/readelf.txt
+Finished building: output/readelf.txt
+ 
+Invoking: Objcopy (object content copy)
+nds32le-elf-objcopy -S -O binary "roboeffect_release.adx" output/roboeffect_release.bin
+Finished building: output/roboeffect_release.bin
+ 
+Invoking: Size (section size listing)
+nds32le-elf-size  "roboeffect_release.adx" | tee output/.PHONY.size
+   text (code + rodata)	   data	    bss	    dec	    hex	filename
+ 651994 (496902 + 155092)	   1352	  11616	 664962	  a2582	roboeffect_release.adx
+Finished building: output/.PHONY.size
+ 
+
+19:48:17 Build Finished (took 5s.828ms)
+

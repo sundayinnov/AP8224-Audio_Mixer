@@ -1,0 +1,15 @@
+Info : 491 208 nds32.c:4037 nds32_reset_halt(): reset halt as init
+Info : 965 405 server.c:373 add_service(): Listening on port 9902 for gdb connections
+Info : 981 988 server.c:101 add_connection(): accepting 'telnet' connection on tcp/9901
+Info : 982 988 telnet_server.c:209 telnet_new_connection(): Establising Telnet connection
+Info : 983 988 telnet_server.c:237 telnet_new_connection(): Negotiate telnet options
+Info : 984 989 telnet_server.c:247 telnet_new_connection(): telnet banner: Open On-Chip Debugger
+Info : 988 991 server.c:101 add_connection(): accepting 'telnet' connection on tcp/9901
+Info : 989 991 telnet_server.c:209 telnet_new_connection(): Establising Telnet connection
+Info : 990 991 telnet_server.c:237 telnet_new_connection(): Negotiate telnet options
+Info : 991 991 telnet_server.c:247 telnet_new_connection(): telnet banner: Open On-Chip Debugger
+Info : 1007 1562 server.c:101 add_connection(): accepting 'burner' connection on tcp/9900
+EDM version 0x1012Info : 1041 1570 nds32_v3.c:780 nds32_update_edm_config(): nds32.cpu0: total hardware breakpoint 8 (simple breakpoint 0)
+Info : 1042 1570 nds32_v3.c:781 nds32_update_edm_config(): nds32.cpu0: total hardware watchpoint 8
+Info : 1077 1570 nds32.c:2969 nds32_login(): edm_passcode =>Current privilege level: 0
+Info : 1115 22566 server.c:601 server_loop(): dropped 'burner' connection

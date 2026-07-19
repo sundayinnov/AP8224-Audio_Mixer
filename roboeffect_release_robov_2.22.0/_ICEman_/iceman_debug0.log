@@ -1,0 +1,16 @@
+/cygdrive/C/Users/Administrator/Desktop/240729/software/roboeffect_release_robov_2.22.0/_ICEman_/iceman_debug0.log
+User : 101 2 command.c:546 command_print(): debug_level: 2
+Info : 132 4 transport.c:117 allow_transports(): only one transport option; autoselect 'aice_jtag'
+User : 156 4 command.c:546 command_print(): trst_and_srst separate srst_gates_jtag trst_push_pull srst_open_drain connect_deassert_srst
+User : 163 4 command.c:546 command_print(): adapter speed: RCLK - adaptive
+Info : 191 35 aice_apis.c:945 aice_get_info(): AICE version: hw_ver = 0x20002, fw_ver = 0x0, fpga_ver = 0x0
+Info : 193 35 aice_apis.c:949 aice_get_info(): AICE hardware features: 0xc0000005
+Info : 195 36 aice_apis.c:958 aice_get_info(): AICE batch data buffer size: 128 words
+Info : 215 192 aice_apis.c:2130 aice_open_device(): AICE initialization started
+Info : 225 198 aice_interface.c:313 aice_init(): AICE JTAG Interface ready
+Info : 237 201 core.c:1487 adapter_init(): RCLK (adaptive clock speed)
+Info : 423 205 nds32_cmd.c:953 handle_nds32_soft_reset_halt_command(): nds32.cpu0: soft-reset-halt: off
+Info : 435 205 nds32_cmd.c:879 handle_nds32_global_stop_command(): nds32.cpu0: global stop: off
+Info : 440 207 server.c:373 add_service(): Listening on port 6666 for tcl connections
+Info : 441 207 server.c:373 add_service(): Listening on port 9901 for telnet connections
+Info : 446 207 server.c:373 add_service(): Listening on port 9900 for burner connections
